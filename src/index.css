@@ -1,0 +1,15 @@
+
+
+/* Optional global styles */
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background-color: #f3f4f6; /* light gray background */
+}
+body, html, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+
